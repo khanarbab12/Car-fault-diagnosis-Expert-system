@@ -1,0 +1,28 @@
+digraph CarFaultArchitecture {
+  graph [rankdir=TB, bgcolor="white", pad="0.22", nodesep="0.38", ranksep="0.52",
+         splines=ortho, outputorder=edgesfirst, fontname="Arial", fontsize=16,
+         label="Car Fault Diagnosis Expert System — Architecture", labelloc="t", labeljust="c"];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=11,
+        margin="0.17,0.12", color="#64748b", penwidth=1.4];
+  edge [color="#475569", penwidth=1.5, arrowsize=0.8, fontname="Arial", fontsize=9];
+
+  user [label="User / vehicle owner\nReports symptoms and check findings", fillcolor="#e0f2fe", color="#0284c7"];
+  ui [label="Interface layer\nCLI • Tkinter • Streamlit\n300 yes/no questions", fillcolor="#dcfce7", color="#16a34a"];
+  memory [label="Working memory\nSymptom facts • observation facts", fillcolor="#fef3c7", color="#d97706"];
+  kb [label="Knowledge base\n300 assertions • 100 rules\n100 diagnoses + advice", fillcolor="#fee2e2", color="#dc2626"];
+  matcher [label="Inference engine\nLocal dependency-free matcher\nFact patterns • salience", fillcolor="#ede9fe", color="#7c3aed"];
+  ranker [label="Conflict resolution\nHeuristic rule-match score\nSalience • severity • stable order", fillcolor="#ffedd5", color="#ea580c"];
+  safety [label="Safety checks\nIndependent of rule matches\nOil • heat • brakes • fuel/exhaust\nElectrical • wheel/steering", fillcolor="#ffe4e6", color="#e11d48"];
+  alerts [label="Safety alerts\nStop / tow / inspect guidance", fillcolor="#fff1f2", color="#e11d48"];
+  report [label="Diagnosis + explanation report\nRanked candidates • severity • advice\nSafety warnings • fired rules • matched facts", fillcolor="#f1f5f9", color="#475569"];
+
+  user -> ui -> memory;
+  kb -> matcher -> ranker;
+  memory -> matcher;
+  memory -> safety -> alerts -> report;
+  ranker -> report;
+
+  {rank=same; user; ui; memory;}
+  {rank=same; kb; matcher; ranker;}
+  {rank=same; safety; alerts; report;}
+}

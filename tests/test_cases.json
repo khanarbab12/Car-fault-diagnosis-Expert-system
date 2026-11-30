@@ -1,0 +1,310 @@
+[
+  {
+    "case_id": "TC01",
+    "description": "Classic pattern for blown head gasket: persistent white smoke; milky oil on dipstick; two adjacent cylinders low",
+    "symptoms": [
+      "eng_white_smoke",
+      "eng_oil_milky",
+      "eng_adjacent_cyl_low"
+    ],
+    "expected_diagnosis": "ENG_HEAD_GASKET_FAILURE"
+  },
+  {
+    "case_id": "TC02",
+    "description": "Classic pattern for worn connecting rod or main bearings: deep knocking from engine; oil pressure warning light; low oil pressure on gauge",
+    "symptoms": [
+      "eng_knocking",
+      "eng_oil_light",
+      "eng_oil_pressure_low"
+    ],
+    "expected_diagnosis": "ENG_BEARING_FAILURE"
+  },
+  {
+    "case_id": "TC03",
+    "description": "Classic pattern for stretched timing chain or worn tensioner: rattle on cold start; cam/crank correlation code; check engine light on; rough idle",
+    "symptoms": [
+      "eng_rattle_cold_start",
+      "eng_cam_code",
+      "eng_check_light",
+      "eng_rough_idle"
+    ],
+    "expected_diagnosis": "ENG_TIMING_CHAIN_STRETCH"
+  },
+  {
+    "case_id": "TC04",
+    "description": "Classic pattern for weak, aged battery: slow cranking; battery over 4 years old; fails load test; under 12.0 v engine off",
+    "symptoms": [
+      "bat_slow_crank",
+      "bat_old",
+      "bat_load_test_fail",
+      "bat_voltage_low_off"
+    ],
+    "expected_diagnosis": "BAT_WEAK_OLD_BATTERY"
+  },
+  {
+    "case_id": "TC05",
+    "description": "Classic pattern for failed alternator: battery warning light; under 13.5 v running; no alternator output; dies while driving",
+    "symptoms": [
+      "bat_battery_light",
+      "bat_voltage_low_running",
+      "bat_alt_output_zero",
+      "bat_dies_driving"
+    ],
+    "expected_diagnosis": "BAT_ALTERNATOR_FAILURE"
+  },
+  {
+    "case_id": "TC06",
+    "description": "Classic pattern for parasitic battery drain: battery dies overnight; parasitic drain; runs fine after a jump",
+    "symptoms": [
+      "bat_dies_overnight",
+      "bat_parasitic_drain",
+      "bat_after_jump_ok"
+    ],
+    "expected_diagnosis": "BAT_PARASITIC_DRAIN"
+  },
+  {
+    "case_id": "TC07",
+    "description": "Classic pattern for no fuel delivery (pump relay or pump circuit): long cranking before start; no pump prime sound; no injector pulse",
+    "symptoms": [
+      "fue_long_crank",
+      "fue_no_pump_prime",
+      "fue_no_injector_pulse"
+    ],
+    "expected_diagnosis": "FUE_FUEL_DELIVERY_FAILURE"
+  },
+  {
+    "case_id": "TC08",
+    "description": "Classic pattern for leaking injector or fuel rail seal: leaking injector; fuel smell outside; poor fuel economy",
+    "symptoms": [
+      "fue_injector_leak",
+      "fue_smell_outside",
+      "fue_poor_mpg"
+    ],
+    "expected_diagnosis": "FUE_INJECTOR_LEAK"
+  },
+  {
+    "case_id": "TC09",
+    "description": "Classic pattern for worn spark plugs: misfire when accelerating; worn spark plugs; plugs overdue; poor acceleration",
+    "symptoms": [
+      "ign_misfire_accel",
+      "ign_plugs_worn",
+      "ign_plugs_overdue",
+      "ign_poor_accel"
+    ],
+    "expected_diagnosis": "IGN_WORN_PLUGS"
+  },
+  {
+    "case_id": "TC10",
+    "description": "Classic pattern for failed crankshaft position sensor: cranks but never fires; no spark on all cylinders; crank sensor code; tachometer jumps",
+    "symptoms": [
+      "ign_no_start_no_spark",
+      "ign_no_spark_all",
+      "ign_crank_code",
+      "ign_tach_jumps"
+    ],
+    "expected_diagnosis": "IGN_CRANK_SENSOR_FAILURE"
+  },
+  {
+    "case_id": "TC11",
+    "description": "Classic pattern for thermostat stuck closed: engine overheating; temperature gauge high; thermostat stuck closed",
+    "symptoms": [
+      "coo_overheating",
+      "coo_gauge_high",
+      "coo_thermostat_closed"
+    ],
+    "expected_diagnosis": "COO_THERMOSTAT_STUCK_CLOSED"
+  },
+  {
+    "case_id": "TC12",
+    "description": "Classic pattern for electric cooling fan not working: electric fan not running; overheats only at idle; temperature gauge high",
+    "symptoms": [
+      "coo_fan_not_running",
+      "coo_overheat_idle",
+      "coo_gauge_high"
+    ],
+    "expected_diagnosis": "COO_ELECTRIC_FAN_FAILURE"
+  },
+  {
+    "case_id": "TC13",
+    "description": "Classic pattern for combustion gas in cooling system: exhaust gas in coolant; coolant loss, no visible leak; engine overheating; steam from hood",
+    "symptoms": [
+      "coo_combustion_gas",
+      "coo_coolant_loss",
+      "coo_overheating",
+      "coo_steam_hood"
+    ],
+    "expected_diagnosis": "COO_HEAD_GASKET_COOLANT_PATH"
+  },
+  {
+    "case_id": "TC14",
+    "description": "Classic pattern for pads worn to the backing plate: grinding when braking; pads below 3 mm; scored rotors",
+    "symptoms": [
+      "brk_grind",
+      "brk_pads_thin",
+      "brk_rotors_scored"
+    ],
+    "expected_diagnosis": "BRK_METAL_ON_METAL"
+  },
+  {
+    "case_id": "TC15",
+    "description": "Classic pattern for failing master cylinder: pedal sinks to floor; fluid leak at master cylinder; brake fluid low",
+    "symptoms": [
+      "brk_pedal_sinks",
+      "brk_master_leak",
+      "brk_fluid_low"
+    ],
+    "expected_diagnosis": "BRK_MASTER_CYLINDER_FAILURE"
+  },
+  {
+    "case_id": "TC16",
+    "description": "Classic pattern for seized brake caliper: pulls to one side when braking; sticking caliper; one wheel much hotter; uneven pad wear",
+    "symptoms": [
+      "brk_pull_side",
+      "brk_caliper_sticking",
+      "brk_one_wheel_hot",
+      "brk_pads_uneven"
+    ],
+    "expected_diagnosis": "BRK_CALIPER_SEIZED"
+  },
+  {
+    "case_id": "TC17",
+    "description": "Classic pattern for worn automatic transmission clutch packs: burnt fluid; metal in fluid; gears slipping; delayed engagement",
+    "symptoms": [
+      "trn_fluid_burnt",
+      "trn_fluid_metal",
+      "trn_slipping",
+      "trn_delayed_engage"
+    ],
+    "expected_diagnosis": "TRN_CLUTCH_PACK_WEAR"
+  },
+  {
+    "case_id": "TC18",
+    "description": "Classic pattern for worn clutch: clutch slipping; clutch disc worn; flywheel hot spots; burning smell",
+    "symptoms": [
+      "trn_clutch_slip",
+      "trn_disc_thin",
+      "trn_flywheel_spots",
+      "trn_burning_smell"
+    ],
+    "expected_diagnosis": "TRN_CLUTCH_WORN"
+  },
+  {
+    "case_id": "TC19",
+    "description": "Classic pattern for failed relay: relay does not click; horn not working; a/c clutch will not engage; blown fuse found",
+    "symptoms": [
+      "ele_relay_stuck",
+      "ele_horn_dead",
+      "ele_ac_no_engage",
+      "ele_fuse_blown_found"
+    ],
+    "expected_diagnosis": "ELE_RELAY_FAILURE"
+  },
+  {
+    "case_id": "TC20",
+    "description": "Classic pattern for blocked catalytic converter: gradual power loss; high back pressure; red-hot converter; converter rattles when tapped",
+    "symptoms": [
+      "exh_power_loss",
+      "exh_backpressure_high",
+      "exh_glowing",
+      "exh_cat_rattle"
+    ],
+    "expected_diagnosis": "EXH_CATALYST_BLOCKED"
+  },
+  {
+    "case_id": "TC21",
+    "description": "Classic pattern for cracked exhaust flex pipe: cracked flex pipe; hissing from exhaust; exhaust smell in cabin; leak found in smoke test",
+    "symptoms": [
+      "exh_flex_cracked",
+      "exh_hissing",
+      "exh_fumes_cabin",
+      "exh_smoke_test_leak"
+    ],
+    "expected_diagnosis": "EXH_FLEX_PIPE_LEAK"
+  },
+  {
+    "case_id": "TC22",
+    "description": "Classic pattern for blocked diesel particulate filter: dpf code; high dpf differential pressure; sooty tailpipe; failed emissions test",
+    "symptoms": [
+      "exh_dpf_code",
+      "exh_dpf_pressure",
+      "exh_tailpipe_sooty",
+      "exh_failed_emissions"
+    ],
+    "expected_diagnosis": "EXH_DPF_BLOCKED"
+  },
+  {
+    "case_id": "TC23",
+    "description": "Classic pattern for failing wheel bearing: wheel bearing play; wheel wobbles when lifted; vibration through steering wheel; bearing noise changes in turns; cupped tyres",
+    "symptoms": [
+      "sus_bearing_play",
+      "sus_wheel_wobble",
+      "sus_wheel_vibration",
+      "sus_bearing_noise_turn",
+      "sus_tire_cupping"
+    ],
+    "expected_diagnosis": "SUS_WHEEL_BEARING_FAILURE"
+  },
+  {
+    "case_id": "TC24",
+    "description": "Classic pattern for power steering pump, belt or leak fault: power steering fluid leak; power steering pump whine; heavy steering; power steering belt slipping",
+    "symptoms": [
+      "sus_ps_leak",
+      "sus_ps_whine",
+      "sus_hard_steering",
+      "sus_ps_belt_slip"
+    ],
+    "expected_diagnosis": "SUS_POWER_STEERING_FAULT"
+  },
+  {
+    "case_id": "TC25",
+    "description": "Fallback: a single ticking noise is not enough evidence for any rule.",
+    "symptoms": [
+      "eng_ticking"
+    ],
+    "expected_diagnosis": "NO_DIAGNOSIS"
+  },
+  {
+    "case_id": "TC26",
+    "description": "Fallback: scattered symptoms from three subsystems that do not form any fault pattern.",
+    "symptoms": [
+      "eng_ticking",
+      "bat_dim_headlights",
+      "brk_squeal"
+    ],
+    "expected_diagnosis": "NO_DIAGNOSIS"
+  },
+  {
+    "case_id": "TC27",
+    "description": "Two independent faults at once (failed alternator and stuck thermostat); the alternator rule is stronger.",
+    "symptoms": [
+      "bat_battery_light",
+      "bat_voltage_low_running",
+      "bat_alt_output_zero",
+      "bat_dies_driving",
+      "coo_overheating",
+      "coo_gauge_high",
+      "coo_thermostat_closed"
+    ],
+    "expected_diagnosis": "BAT_ALTERNATOR_FAILURE",
+    "also_expected": [
+      "COO_THERMOSTAT_STUCK_CLOSED"
+    ]
+  },
+  {
+    "case_id": "TC28",
+    "description": "Two independent faults at once (worn pads and a leaking fuel line); both must be reported.",
+    "symptoms": [
+      "brk_squeal",
+      "brk_pads_thin",
+      "brk_long_stop",
+      "brk_warning_light",
+      "fue_line_leak",
+      "fue_smell_cabin",
+      "fue_smell_outside"
+    ],
+    "expected_diagnosis": "BRK_PADS_WORN",
+    "also_expected": [
+      "FUE_LINE_LEAK"
+    ]
+  }
+]

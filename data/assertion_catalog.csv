@@ -1,0 +1,301 @@
+id,const_name,category,text,question,kind
+A001,ENG_CRANKS_NO_START,engine,Engine cranks but does not start,Does the engine crank at normal speed but refuse to start?,symptom
+A002,ENG_ROUGH_IDLE,engine,Rough idle,Does the engine idle roughly or shake when the car is stopped?,symptom
+A003,ENG_STALLS_IDLE,engine,Stalls at idle,Does the engine stall when idling or when you come to a stop?,symptom
+A004,ENG_MISFIRE,engine,Misfire under load,Does the engine stumble or jerk when you accelerate?,symptom
+A005,ENG_CHECK_LIGHT,engine,Check engine light on,Is the check engine (malfunction) light on?,symptom
+A006,ENG_BLUE_SMOKE,engine,Blue smoke from exhaust,Do you see blue-grey smoke coming from the exhaust while driving?,symptom
+A007,ENG_BLUE_SMOKE_STARTUP,engine,Blue smoke on start-up,Is there a puff of blue smoke from the exhaust right after a cold start?,symptom
+A008,ENG_WHITE_SMOKE,engine,Persistent white smoke,Is there thick white smoke from the exhaust that continues after the engine warms up?,symptom
+A009,ENG_BLACK_SMOKE,engine,Black smoke from exhaust,Do you see black smoke from the exhaust when accelerating?,symptom
+A010,ENG_OIL_CONSUMPTION,engine,High oil consumption,Does the engine use more than 1 litre of oil between oil changes?,symptom
+A011,ENG_KNOCKING,engine,Deep knocking from engine,Do you hear a deep knocking from the lower engine that gets faster with RPM?,symptom
+A012,ENG_TICKING,engine,Ticking from top of engine,Do you hear a light ticking or tapping from the top of the engine?,symptom
+A013,ENG_OIL_LIGHT,engine,Oil pressure warning light,Does the oil pressure warning light come on while driving?,symptom
+A014,ENG_LOW_POWER,engine,Loss of engine power,Has the engine lost power or does it feel sluggish?,symptom
+A015,ENG_RATTLE_COLD_START,engine,Rattle on cold start,Do you hear a rattle from the front of the engine for a few seconds after a cold start?,symptom
+A016,ENG_HIGH_FUEL_USE,engine,High fuel consumption,Has fuel consumption increased noticeably?,symptom
+A017,ENG_HESITATION,engine,Hesitation on acceleration,Does the car hesitate or bog down when you press the accelerator?,symptom
+A018,ENG_OIL_MILKY,engine,Milky oil on dipstick,Is the oil on the dipstick or under the filler cap milky or creamy?,observation
+A019,ENG_OIL_LEVEL_LOW,engine,Oil level below minimum,Is the oil level below the minimum mark on the dipstick?,observation
+A020,ENG_COMPRESSION_LOW_ONE,engine,Low compression in one cylinder,Did a compression test show one cylinder much lower than the others?,observation
+A021,ENG_COMPRESSION_LOW_ALL,engine,Low compression in all cylinders,Did a compression test show low readings on all cylinders?,observation
+A022,ENG_ADJACENT_CYL_LOW,engine,Two adjacent cylinders low,Did a compression test show two neighbouring cylinders low?,observation
+A023,ENG_PLUG_OILY,engine,Oil-fouled spark plugs,Are the spark plugs wet or coated with engine oil?,observation
+A024,ENG_OIL_LEAK_VISIBLE,engine,Oil leak visible,Can you see oil drips or wet oil on the engine or under the car?,observation
+A025,ENG_VACUUM_LOW,engine,Low or unsteady vacuum,Is the intake vacuum at idle low or fluctuating on a vacuum gauge?,observation
+A026,ENG_CAM_CODE,engine,Cam/crank correlation code,Does a scan tool show a cam-crank correlation code (P0016 or P0017)?,observation
+A027,ENG_MISFIRE_CODE,engine,Cylinder misfire code,Does a scan tool show a cylinder misfire code (P0300 to P0308)?,observation
+A028,ENG_OIL_SLUDGE,engine,Sludge under oil cap,Is there black sludge under the oil filler cap or valve cover?,observation
+A029,ENG_OIL_OVERDUE,engine,Oil change overdue,"Has it been more than 15,000 km since the last oil change?",observation
+A030,ENG_OIL_PRESSURE_LOW,engine,Low oil pressure on gauge,Does a mechanical gauge show oil pressure below specification?,observation
+A031,BAT_SLOW_CRANK,battery,Slow cranking,Does the engine crank slowly or sluggishly when starting?,symptom
+A032,BAT_CLICKING_NO_CRANK,battery,"Clicking, no crank","When you turn the key, do you hear rapid clicking but the engine does not crank?",symptom
+A033,BAT_NO_DASH_LIGHTS,battery,Dash lights dead,Are the dashboard lights completely dead or very dim when you turn the key?,symptom
+A034,BAT_DIM_HEADLIGHTS,battery,Dim headlights,"Are the headlights dim, especially at idle?",symptom
+A035,BAT_BATTERY_LIGHT,battery,Battery warning light,Is the battery/charging warning light on while driving?,symptom
+A036,BAT_NEEDS_JUMP,battery,Needs jump start,Does the car need a jump start to get going?,symptom
+A037,BAT_DIES_OVERNIGHT,battery,Battery dies overnight,Does the battery go flat after the car sits overnight or for a day or two?,symptom
+A038,BAT_DIES_DRIVING,battery,Dies while driving,Has the engine died while driving with the electrics fading out?,symptom
+A039,BAT_ALT_WHINE,battery,Alternator whine,Do you hear a whining or growling noise from the alternator?,symptom
+A040,BAT_BURNING_SMELL,battery,Rotten-egg or burning smell,Do you smell rotten eggs or burning near the battery?,symptom
+A041,BAT_ELECTRICAL_FLICKER,battery,Flickering electrics,Do lights or gauges flicker randomly?,symptom
+A042,BAT_WINDOWS_SLOW,battery,Slow power windows,Do the power windows move more slowly than usual?,symptom
+A043,BAT_RADIO_RESETS,battery,Radio or clock resets,Does the radio or clock reset itself?,symptom
+A044,BAT_VOLTAGE_LOW_OFF,battery,Under 12.0 V engine off,Does a multimeter show below 12.0 V across the battery with the engine off?,observation
+A045,BAT_VOLTAGE_LOW_RUNNING,battery,Under 13.5 V running,Does a multimeter show below 13.5 V across the battery with the engine running?,observation
+A046,BAT_VOLTAGE_HIGH_RUNNING,battery,Over 15.0 V running,Does a multimeter show above 15.0 V across the battery with the engine running?,observation
+A047,BAT_TERMINAL_CORROSION,battery,Corroded terminals,Are the battery terminals covered in white or green corrosion?,observation
+A048,BAT_LOOSE_TERMINAL,battery,Loose terminal clamp,Can you move a battery terminal clamp by hand?,observation
+A049,BAT_OLD,battery,Battery over 4 years old,Is the battery more than four years old?,observation
+A050,BAT_SWOLLEN,battery,Swollen battery case,Is the battery case bulging or swollen?,observation
+A051,BAT_LOAD_TEST_FAIL,battery,Fails load test,Did the battery fail a load test?,observation
+A052,BAT_PARASITIC_DRAIN,battery,Parasitic drain,Does an ammeter show more than 50 mA draining with the car off?,observation
+A053,BAT_BELT_LOOSE,battery,Loose or glazed alternator belt,"Is the alternator belt loose, cracked or glazed?",observation
+A054,BAT_GROUND_CORRODED,battery,Corroded ground strap,Is the engine or body ground strap corroded or loose?,observation
+A055,BAT_HOT_CLIMATE,battery,Hot climate use,Is the car regularly used in very hot weather?,observation
+A056,BAT_ELECTROLYTE_LOW,battery,Low electrolyte,Is the electrolyte level below the plates in any cell?,observation
+A057,BAT_CABLES_HOT,battery,Hot starter cables,Do the battery or starter cables get hot when cranking?,observation
+A058,BAT_SHORT_TRIPS,battery,Mostly short trips,Is the car mostly used for short trips under 10 minutes?,observation
+A059,BAT_AFTER_JUMP_OK,battery,Runs fine after a jump,Does the car run normally after a jump start but fail to start again later?,observation
+A060,BAT_ALT_OUTPUT_ZERO,battery,No alternator output,Does a test show zero charging output from the alternator?,observation
+A061,FUE_HARD_START,fuel_system,Hard starting,"Is the engine hard to start, especially when hot?",symptom
+A062,FUE_LONG_CRANK,fuel_system,Long cranking before start,Does the engine crank for several seconds before it finally starts?,symptom
+A063,FUE_STALLS_ACCEL,fuel_system,Stalls on acceleration,Does the engine stall or die when you accelerate?,symptom
+A064,FUE_HESITATION_ACCEL,fuel_system,Hesitation under acceleration,Does the car hesitate or surge when you accelerate hard?,symptom
+A065,FUE_POWER_LOSS_HILL,fuel_system,Power loss on hills,Does the car lose power when climbing hills or carrying a load?,symptom
+A066,FUE_SPUTTER_HIGHWAY,fuel_system,Sputtering at highway speed,Does the engine sputter or cough at highway speed?,symptom
+A067,FUE_SMELL_OUTSIDE,fuel_system,Fuel smell outside,Do you smell petrol or diesel around the car?,symptom
+A068,FUE_SMELL_CABIN,fuel_system,Fuel smell in cabin,Do you smell fuel inside the car?,symptom
+A069,FUE_TANK_WHINE,fuel_system,Whine from fuel tank,Do you hear a loud whine from the fuel tank area?,symptom
+A070,FUE_POOR_MPG,fuel_system,Poor fuel economy,Has fuel economy dropped without a change in driving?,symptom
+A071,FUE_HOT_RESTART,fuel_system,Hard to restart when hot,Is the car hard to restart right after being switched off when hot?,symptom
+A072,FUE_SURGING_CRUISE,fuel_system,Surging at steady speed,Does the engine speed surge up and down at steady cruising speed?,symptom
+A073,FUE_DIES_CORNERING,fuel_system,Dies when cornering or low tank,Does the engine die or sputter when cornering or when the tank is nearly empty?,symptom
+A074,FUE_PRESSURE_LOW,fuel_system,Low fuel pressure,Does a gauge show fuel pressure below specification?,observation
+A075,FUE_PRESSURE_DROPS,fuel_system,Pressure drops after shut-off,Does fuel pressure fall quickly after the engine is switched off?,observation
+A076,FUE_FILTER_OLD,fuel_system,Fuel filter overdue,"Has the fuel filter gone more than 60,000 km without replacement?",observation
+A077,FUE_FLOW_LOW,fuel_system,Low fuel flow,Is the fuel flow from the filter outlet weak in a flow test?,observation
+A078,FUE_INJECTOR_LEAK,fuel_system,Leaking injector,Do you see fuel wetness around an injector or fuel rail?,observation
+A079,FUE_NO_INJECTOR_PULSE,fuel_system,No injector pulse,Does a noid light or scope show no injector pulse?,observation
+A080,FUE_INJECTOR_SPRAY_POOR,fuel_system,Poor spray pattern,Did an injector test show a poor or dribbling spray pattern?,observation
+A081,FUE_NO_PUMP_PRIME,fuel_system,No pump prime sound,Is there no fuel pump hum for two seconds when you turn the key on?,observation
+A082,FUE_WATER_IN_FUEL,fuel_system,Water in fuel,Is there water or a cloudy layer in a fuel sample?,observation
+A083,FUE_LEAN_CODE,fuel_system,Lean code stored,Does a scan tool show a lean code (P0171 or P0174)?,observation
+A084,FUE_RICH_CODE,fuel_system,Rich code stored,Does a scan tool show a rich code (P0172 or P0175)?,observation
+A085,FUE_EVAP_CODE,fuel_system,EVAP code stored,Does a scan tool show an EVAP leak code (P0440 to P0457)?,observation
+A086,FUE_CAP_LOOSE,fuel_system,Loose or damaged fuel cap,"Is the fuel cap loose, cracked or missing its seal?",observation
+A087,FUE_FUEL_IN_VACUUM,fuel_system,Fuel in vacuum line,Is there fuel in the pressure regulator vacuum hose?,observation
+A088,FUE_LINE_LEAK,fuel_system,Wet fuel line,Is a fuel line or fitting wet with fuel?,observation
+A089,FUE_TANK_DEBRIS,fuel_system,Debris in tank,Is there rust or dirt in the fuel tank or pump strainer?,observation
+A090,FUE_TRIM_HIGH,fuel_system,High fuel trim,Does a scan tool show long-term fuel trim above +15 percent?,observation
+A091,IGN_MISFIRE_ACCEL,ignition,Misfire when accelerating,Does the engine misfire or stumble when accelerating?,symptom
+A092,IGN_MISFIRE_WET,ignition,Misfire in wet weather,Does the engine misfire mainly in damp or rainy weather?,symptom
+A093,IGN_HARD_START,ignition,Hard starting,Is the engine slow to start even though it cranks normally?,symptom
+A094,IGN_NO_START_NO_SPARK,ignition,Cranks but never fires,Does the engine crank but never fire at all?,symptom
+A095,IGN_BACKFIRE,ignition,Backfire through intake,Do you hear popping or backfiring through the intake?,symptom
+A096,IGN_STALLS_HOT,ignition,Stalls when hot,Does the engine stall once fully warm and restart after cooling?,symptom
+A097,IGN_ROUGH_IDLE,ignition,Rough idle,Does the idle feel rough or uneven?,symptom
+A098,IGN_POOR_ACCEL,ignition,Poor acceleration,Is acceleration weak or sluggish?,symptom
+A099,IGN_FUEL_USE,ignition,Higher fuel use,Is fuel consumption higher than normal?,symptom
+A100,IGN_FLASHING_LIGHT,ignition,Flashing check engine light,Is the check engine light flashing?,symptom
+A101,IGN_SHAKES_IDLE,ignition,Shaking at idle,Does the whole car shake at idle?,symptom
+A102,IGN_PINGING,ignition,Pinging under load,Do you hear a metallic pinging when accelerating or climbing?,symptom
+A103,IGN_TACH_JUMPS,ignition,Tachometer jumps,Does the tachometer needle jump or drop to zero while driving?,symptom
+A104,IGN_SPARK_WEAK,ignition,Weak spark,"Is the spark weak, thin or orange when tested?",observation
+A105,IGN_NO_SPARK_ALL,ignition,No spark on all cylinders,Is there no spark at any cylinder when tested?,observation
+A106,IGN_NO_SPARK_ONE,ignition,No spark on one cylinder,Is there no spark at just one cylinder?,observation
+A107,IGN_PLUGS_WORN,ignition,Worn spark plugs,Are the plug electrodes rounded off or the gap too wide?,observation
+A108,IGN_PLUGS_FOULED,ignition,Carbon-fouled plugs,Are the plugs covered with black carbon deposits?,observation
+A109,IGN_PLUGS_OVERDUE,ignition,Plugs overdue,"Have the spark plugs gone beyond the service interval (about 100,000 km)?",observation
+A110,IGN_COIL_RESISTANCE,ignition,Coil resistance out of spec,Is the ignition coil resistance outside the specified range?,observation
+A111,IGN_WIRES_CRACKED,ignition,Cracked plug wires,Do the plug wires show cracks or arcing in the dark?,observation
+A112,IGN_CAP_CRACKED,ignition,Cracked distributor cap,Is the distributor cap cracked or carbon-tracked?,observation
+A113,IGN_CRANK_CODE,ignition,Crank sensor code,Does a scan tool show a crankshaft sensor code (P0335)?,observation
+A114,IGN_CAM_CODE,ignition,Cam sensor code,Does a scan tool show a camshaft sensor code (P0340)?,observation
+A115,IGN_COIL_CODE,ignition,Ignition coil code,Does a scan tool show a coil circuit code (P0351 to P0358)?,observation
+A116,IGN_MISFIRE_CODE_SINGLE,ignition,Single-cylinder misfire code,Does a scan tool show a misfire code for one specific cylinder?,observation
+A117,IGN_TIMING_OFF,ignition,Ignition timing incorrect,Does a timing light show ignition timing off specification?,observation
+A118,IGN_MODULE_HOT,ignition,Module fails when hot,Does the ignition module stop working when hot and recover when cooled?,observation
+A119,IGN_KNOCK_CODE,ignition,Knock sensor code,Does a scan tool show a knock sensor code (P0325)?,observation
+A120,IGN_PLUGS_MELTED,ignition,Melted plug electrodes,Do the plug electrodes look melted or blistered?,observation
+A121,COO_OVERHEATING,cooling,Engine overheating,Does the engine overheat?,symptom
+A122,COO_GAUGE_HIGH,cooling,Temperature gauge high,Does the temperature gauge climb into the red or near hot?,symptom
+A123,COO_GAUGE_LOW,cooling,Engine never warms up,Does the temperature gauge stay low even after a long drive?,symptom
+A124,COO_STEAM_HOOD,cooling,Steam from hood,Do you see steam coming from under the hood?,symptom
+A125,COO_HEATER_COLD,cooling,Heater blows cold,Does the heater blow cold or lukewarm air in cold weather?,symptom
+A126,COO_SWEET_SMELL,cooling,Sweet coolant smell,Do you smell a sweet syrupy smell from the engine bay?,symptom
+A127,COO_FAN_NOISY,cooling,Loud cooling fan,Is the cooling fan unusually loud or roaring?,symptom
+A128,COO_OVERHEAT_IDLE,cooling,Overheats only at idle,Does it overheat in traffic or at idle but cool down when moving?,symptom
+A129,COO_OVERHEAT_HIGHWAY,cooling,Overheats at speed,Does it overheat at highway speed or under load?,symptom
+A130,COO_COOLANT_LOSS,cooling,"Coolant loss, no visible leak",Does the coolant level drop with no visible leak?,symptom
+A131,COO_WARNING_LIGHT,cooling,Coolant warning light,Is the coolant temperature or level warning light on?,symptom
+A132,COO_WHINE_FRONT,cooling,Whine from engine front,Do you hear a whine or grinding from the front of the engine?,symptom
+A133,COO_GAUGE_ERRATIC,cooling,Erratic temperature gauge,Does the temperature gauge swing erratically?,symptom
+A134,COO_LEVEL_LOW,cooling,Coolant level low,Is the coolant level below the minimum mark?,observation
+A135,COO_PUDDLE,cooling,Coolant puddle under car,"Is there a green, orange or pink puddle under the car?",observation
+A136,COO_HOSE_BAD,cooling,Swollen or cracked hose,"Is a radiator hose swollen, soft or cracked?",observation
+A137,COO_RADIATOR_LEAK,cooling,Radiator leak,Can you see coolant seeping from the radiator?,observation
+A138,COO_CAP_WEAK,cooling,Radiator cap fails test,Did the radiator cap fail a pressure test?,observation
+A139,COO_THERMOSTAT_CLOSED,cooling,Thermostat stuck closed,Is the upper radiator hose cool while the engine is hot?,observation
+A140,COO_THERMOSTAT_OPEN,cooling,Thermostat stuck open,Does the engine warm up very slowly with the upper hose warming early?,observation
+A141,COO_FAN_NOT_RUNNING,cooling,Electric fan not running,Does the electric fan fail to turn on when the engine is hot?,observation
+A142,COO_FAN_CLUTCH_FREE,cooling,Fan clutch spins freely,Does the mechanical fan spin freely by hand when the engine is hot?,observation
+A143,COO_PUMP_LEAK,cooling,Water pump weep hole leak,Is coolant dripping from the water pump weep hole?,observation
+A144,COO_PUMP_PLAY,cooling,Water pump shaft play,Does the water pump pulley wobble or have play?,observation
+A145,COO_FINS_BLOCKED,cooling,Radiator fins blocked,"Are the radiator fins clogged with dirt, bugs or debris?",observation
+A146,COO_COLD_SPOTS,cooling,Radiator cold spots,Do thermal checks show cold spots across the radiator?,observation
+A147,COO_COMBUSTION_GAS,cooling,Exhaust gas in coolant,Does a block test show combustion gases in the coolant?,observation
+A148,COO_COOLANT_RUSTY,cooling,Rusty or sludgy coolant,"Is the coolant brown, rusty or sludgy?",observation
+A149,COO_BELT_SLIPPING,cooling,Slipping drive belt,"Is the water pump drive belt loose, glazed or squealing?",observation
+A150,COO_TEMP_SENSOR_CODE,cooling,Coolant temp sensor code,Does a scan tool show a coolant temperature sensor code (P0117 or P0118)?,observation
+A151,BRK_SPONGY_PEDAL,brake,Spongy brake pedal,Does the brake pedal feel soft or spongy?,symptom
+A152,BRK_PEDAL_SINKS,brake,Pedal sinks to floor,Does the brake pedal slowly sink to the floor when you hold it?,symptom
+A153,BRK_HARD_PEDAL,brake,Hard brake pedal,Is the brake pedal very hard to press?,symptom
+A154,BRK_SQUEAL,brake,Squealing when braking,Do the brakes squeal when you brake?,symptom
+A155,BRK_GRIND,brake,Grinding when braking,Do you hear metal grinding when you brake?,symptom
+A156,BRK_PULL_SIDE,brake,Pulls to one side when braking,Does the car pull to one side when braking?,symptom
+A157,BRK_WHEEL_SHAKE,brake,Steering wheel shakes when braking,Does the steering wheel shake when you brake from speed?,symptom
+A158,BRK_WARNING_LIGHT,brake,Brake warning light,Is the brake warning light on?,symptom
+A159,BRK_ABS_LIGHT,brake,ABS warning light,Is the ABS warning light on?,symptom
+A160,BRK_PARKING_WEAK,brake,Weak parking brake,Does the parking brake fail to hold the car on a slope?,symptom
+A161,BRK_DRAG,brake,Brakes drag,Does the car feel like it is dragging or smell of burning after driving?,symptom
+A162,BRK_PEDAL_PULSE,brake,Pulsating pedal,Does the brake pedal pulse under your foot when braking?,symptom
+A163,BRK_LONG_STOP,brake,Longer stopping distance,Does the car take longer to stop than it used to?,symptom
+A164,BRK_PADS_THIN,brake,Pads below 3 mm,Are the brake pads thinner than 3 mm?,observation
+A165,BRK_ROTORS_SCORED,brake,Scored rotors,Are the brake rotors deeply grooved or scored?,observation
+A166,BRK_ROTORS_WARPED,brake,Warped rotors,Did a dial gauge show rotor runout beyond specification?,observation
+A167,BRK_FLUID_LOW,brake,Brake fluid low,Is the brake fluid level below the minimum mark?,observation
+A168,BRK_FLUID_OLD,brake,Old or dark fluid,Is the brake fluid dark or more than two years old?,observation
+A169,BRK_WHEEL_LEAK,brake,Fluid leak at wheel,Is there brake fluid wetness at a wheel cylinder or caliper?,observation
+A170,BRK_MASTER_LEAK,brake,Fluid leak at master cylinder,Is there brake fluid at the back of the master cylinder or on the booster?,observation
+A171,BRK_BOOSTER_NO_ASSIST,brake,No booster assist,"Does the pedal stay hard with the engine running, with a hiss from the booster?",observation
+A172,BRK_AIR_IN_LINES,brake,Air in brake lines,Did bleeding show air bubbles in the brake fluid?,observation
+A173,BRK_CALIPER_STICKING,brake,Sticking caliper,Does a caliper piston fail to retract or move freely?,observation
+A174,BRK_ONE_WHEEL_HOT,brake,One wheel much hotter,Is one wheel noticeably hotter than the others after a drive?,observation
+A175,BRK_HOSE_SWOLLEN,brake,Swollen brake hose,Is a flexible brake hose bulging or cracked?,observation
+A176,BRK_WHEEL_SENSOR_CODE,brake,Wheel speed sensor code,Does a scan tool show a wheel speed sensor code?,observation
+A177,BRK_ABS_PUMP_CODE,brake,ABS pump code,Does a scan tool show an ABS pump or hydraulic unit code?,observation
+A178,BRK_DRUM_WORN,brake,Rear shoes worn,Are the rear brake shoes or drums worn below the limit?,observation
+A179,BRK_CABLE_SEIZED,brake,Seized parking cable,Is a parking brake cable stiff or seized?,observation
+A180,BRK_PADS_UNEVEN,brake,Uneven pad wear,Is one pad worn much more than the other on the same wheel?,observation
+A181,TRN_SLIPPING,transmission,Gears slipping,"Does the transmission slip, with revs rising but speed not following?",symptom
+A182,TRN_DELAYED_ENGAGE,transmission,Delayed engagement,Is there a delay before the car moves when you shift into Drive or Reverse?,symptom
+A183,TRN_HARSH_SHIFT,transmission,Harsh shifts,Do gear changes feel harsh or jerky?,symptom
+A184,TRN_NO_REVERSE,transmission,No reverse,Does the car fail to go into reverse or move backward?,symptom
+A185,TRN_LIMP_MODE,transmission,Stuck in limp mode,Does the car stay in one gear (limp mode)?,symptom
+A186,TRN_SHUDDER,transmission,Shudder at cruising speed,Does the car shudder at steady speeds around 60 to 80 km/h?,symptom
+A187,TRN_WHINE_GEAR,transmission,Whine in gear,Do you hear a whining noise that changes with speed or gear?,symptom
+A188,TRN_CLUNK_ENGAGE,transmission,Clunk when engaging,Do you hear or feel a clunk when you select Drive or Reverse?,symptom
+A189,TRN_BURNING_SMELL,transmission,Burning smell,Do you smell burning oil or burning clutch?,symptom
+A190,TRN_GRINDING_SHIFT,transmission,Grinding when shifting,Do the gears grind when you shift a manual gearbox?,symptom
+A191,TRN_CLUTCH_SLIP,transmission,Clutch slipping,Do the revs rise without matching acceleration in a manual car?,symptom
+A192,TRN_POPS_OUT,transmission,Pops out of gear,Does the gear lever jump out of gear under load?,symptom
+A193,TRN_CLUTCH_STIFF,transmission,Stiff or noisy clutch pedal,"Is the clutch pedal stiff, noisy or vibrating?",symptom
+A194,TRN_FLUID_LOW,transmission,Fluid level low,Is the transmission fluid below the minimum mark?,observation
+A195,TRN_FLUID_BURNT,transmission,Burnt fluid,Is the transmission fluid dark brown or black and does it smell burnt?,observation
+A196,TRN_FLUID_METAL,transmission,Metal in fluid,Is there metal glitter or debris in the fluid or on the pan magnet?,observation
+A197,TRN_FLUID_LEAK,transmission,Visible fluid leak,Can you see transmission fluid leaking under the car?,observation
+A198,TRN_PAN_GASKET,transmission,Pan gasket leaking,Is the transmission pan gasket seeping?,observation
+A199,TRN_FILTER_OLD,transmission,Filter never changed,Has the transmission filter and fluid never been changed?,observation
+A200,TRN_SOLENOID_CODE,transmission,Shift solenoid code,Does a scan tool show a shift solenoid code (P0750 to P0770)?,observation
+A201,TRN_TCC_CODE,transmission,Torque converter clutch code,Does a scan tool show a torque converter clutch code (P0740)?,observation
+A202,TRN_SPEED_SENSOR_CODE,transmission,Speed sensor code,Does a scan tool show a transmission speed sensor code (P0715 or P0720)?,observation
+A203,TRN_LINE_PRESSURE_LOW,transmission,Low line pressure,Did a pressure test show low transmission line pressure?,observation
+A204,TRN_DISC_THIN,transmission,Clutch disc worn,Is the clutch disc worn to its limit?,observation
+A205,TRN_FLYWHEEL_SPOTS,transmission,Flywheel hot spots,Does the flywheel show heat spots or scoring?,observation
+A206,TRN_RELEASE_NOISE,transmission,Release bearing noise,Is there a noise when you press the clutch pedal that goes away when you release it?,observation
+A207,TRN_CLUTCH_HYD_LEAK,transmission,Clutch hydraulic leak,Is there a leak at the clutch master or slave cylinder?,observation
+A208,TRN_LINKAGE_WORN,transmission,Worn shift linkage,Is there excessive play in the shift linkage or bushings?,observation
+A209,TRN_MOUNT_WORN,transmission,Broken transmission mount,Is a transmission or engine mount broken or sagging?,observation
+A210,TRN_RATIO_CODE,transmission,Gear ratio code,Does a scan tool show an incorrect gear ratio code (P0730)?,observation
+A211,ELE_STARTER_GRIND,electrical,Grinding when starting,Do you hear grinding from the starter when you crank the engine?,symptom
+A212,ELE_STARTER_FREE_SPIN,electrical,"Starter spins, engine does not turn",Do you hear the starter spin freely without turning the engine?,symptom
+A213,ELE_HEADLIGHT_OUT,electrical,Headlight not working,Is a headlight or tail light not working?,symptom
+A214,ELE_BLOWER_DEAD,electrical,Blower fan dead,Does the heater or air conditioning blower not work at any speed?,symptom
+A215,ELE_WIPERS_SLOW,electrical,Slow or dead wipers,Do the wipers move slowly or not at all?,symptom
+A216,ELE_WINDOWS_DEAD,electrical,Power windows dead,Do several power windows stop working together?,symptom
+A217,ELE_HORN_DEAD,electrical,Horn not working,Is the horn silent when pressed?,symptom
+A218,ELE_LOCKS_FAULT,electrical,Central locking fault,Does the central locking work only sometimes or not at all?,symptom
+A219,ELE_FUSE_BLOWS,electrical,Fuse keeps blowing,Does the same fuse blow again after replacement?,symptom
+A220,ELE_CLUSTER_FLICKER,electrical,Instrument cluster flicker,Does the instrument cluster flicker or reboot?,symptom
+A221,ELE_PLASTIC_SMELL,electrical,Burning plastic smell,Do you smell burning plastic or hot wiring?,symptom
+A222,ELE_AC_NO_ENGAGE,electrical,A/C clutch will not engage,Does the air conditioning compressor clutch not engage?,symptom
+A223,ELE_HYPERFLASH,electrical,Turn signals flash fast,Do the turn signals flash much faster than normal?,symptom
+A224,ELE_STARTER_CURRENT_HIGH,electrical,Starter draws high current,Does the starter draw more current than specified?,observation
+A225,ELE_SOLENOID_CLICK,electrical,"Solenoid clicks, motor silent",Does the starter solenoid click but the motor stays silent?,observation
+A226,ELE_VOLT_DROP_STARTER,electrical,Voltage drop in starter circuit,Is there more than 0.5 V drop in the starter cable circuit while cranking?,observation
+A227,ELE_FUSE_BLOWN_FOUND,electrical,Blown fuse found,Did you find a blown fuse in the affected circuit?,observation
+A228,ELE_RELAY_STUCK,electrical,Relay does not click,Does the relay fail to click or fail a bench test?,observation
+A229,ELE_GROUND_CORRODED,electrical,Corroded ground point,Is a body or chassis ground point corroded?,observation
+A230,ELE_WIRE_CHAFED,electrical,Chafed wiring,Is wiring insulation chafed or rubbed through?,observation
+A231,ELE_CONNECTOR_CORRODED,electrical,Corroded connector,Is a connector green or white with corrosion?,observation
+A232,ELE_BULB_BURNT,electrical,Burnt-out bulb,Is a bulb burnt out or its filament broken?,observation
+A233,ELE_SWITCH_FAIL,electrical,Switch fails continuity,Does the switch fail a continuity check?,observation
+A234,ELE_RESISTOR_OPEN,electrical,Blower resistor open,Is the blower resistor open-circuit or burnt?,observation
+A235,ELE_SHORT_TO_GROUND,electrical,Short to ground,Does a test lamp or meter show a short to ground?,observation
+A236,ELE_O2_CODE,electrical,Oxygen sensor code,Does a scan tool show an oxygen sensor circuit code?,observation
+A237,ELE_MAF_CODE,electrical,MAF sensor code,Does a scan tool show a mass airflow sensor code?,observation
+A238,ELE_TPS_CODE,electrical,Throttle position sensor code,Does a scan tool show a throttle position sensor code?,observation
+A239,ELE_COMM_CODE,electrical,Lost communication code,Does a scan tool show a U-code for lost communication with a module?,observation
+A240,ELE_RODENT_DAMAGE,electrical,Rodent damage,Is there evidence of rodents chewing wires or nesting in the engine bay?,observation
+A241,EXH_LOUD_RUMBLE,exhaust,Loud exhaust rumble,Is the exhaust much louder than normal?,symptom
+A242,EXH_RATTLE,exhaust,Rattle from underneath,Do you hear a rattle or tinny buzz from under the car?,symptom
+A243,EXH_ROTTEN_EGG,exhaust,Rotten-egg smell,Is there a rotten-egg (sulphur) smell from the exhaust?,symptom
+A244,EXH_FUMES_CABIN,exhaust,Exhaust smell in cabin,Do you smell exhaust fumes inside the car?,symptom
+A245,EXH_TICKING_COLD,exhaust,Ticking when cold,Do you hear a ticking from the engine bay that fades as it warms up?,symptom
+A246,EXH_POWER_LOSS,exhaust,Gradual power loss,"Has the engine gradually lost power, especially at high speed?",symptom
+A247,EXH_GLOWING,exhaust,Red-hot converter,Does the catalytic converter glow red after a hard drive?,symptom
+A248,EXH_HISSING,exhaust,Hissing from exhaust,Do you hear hissing or puffing from the exhaust pipes?,symptom
+A249,EXH_DRONE,exhaust,Drone at cruising speed,Is there a low drone at cruising speed?,symptom
+A250,EXH_VIBRATION,exhaust,Vibration in floor,Do you feel vibration through the floor or seat that rises with RPM?,symptom
+A251,EXH_WHITE_VAPOR,exhaust,Persistent water or vapour,Is there persistent water dripping or white vapour from the tailpipe after warm-up?,symptom
+A252,EXH_FAILED_EMISSIONS,exhaust,Failed emissions test,Did the car fail an emissions test?,symptom
+A253,EXH_STALL_LOAD,exhaust,Stalls under heavy load,Does the engine stall or die under heavy load?,symptom
+A254,EXH_RUST_HOLE,exhaust,Holes in muffler or pipe,Is there a visible rust hole in the muffler or pipe?,observation
+A255,EXH_CAT_CODE,exhaust,Catalyst efficiency code,Does a scan tool show a catalyst efficiency code (P0420 or P0430)?,observation
+A256,EXH_CAT_DISCOLORED,exhaust,Discoloured converter,Is the catalytic converter blue or discoloured from heat?,observation
+A257,EXH_BACKPRESSURE_HIGH,exhaust,High back pressure,Did a back-pressure test show a reading above specification?,observation
+A258,EXH_FLEX_CRACKED,exhaust,Cracked flex pipe,Is the flex pipe cracked or torn?,observation
+A259,EXH_MANIFOLD_CRACK,exhaust,Cracked manifold,Is the exhaust manifold cracked?,observation
+A260,EXH_MANIFOLD_GASKET,exhaust,Manifold gasket soot trail,Is there a soot trail around the manifold gasket?,observation
+A261,EXH_HANGER_BROKEN,exhaust,Broken hanger,Is an exhaust hanger or rubber mount broken?,observation
+A262,EXH_MUFFLER_LOOSE,exhaust,Loose muffler baffle,Does the muffler rattle internally when shaken?,observation
+A263,EXH_O2_MIRROR,exhaust,Downstream O2 mirrors upstream,Does the downstream O2 sensor signal copy the upstream sensor?,observation
+A264,EXH_EGR_CODE,exhaust,EGR flow code,Does a scan tool show an EGR flow code (P0401)?,observation
+A265,EXH_EGR_STUCK,exhaust,EGR valve stuck,Is the EGR valve stuck open or coated with carbon?,observation
+A266,EXH_DPF_CODE,exhaust,DPF code,Does a scan tool show a diesel particulate filter code (P2002)?,observation
+A267,EXH_DPF_PRESSURE,exhaust,High DPF differential pressure,Is the DPF differential pressure above specification?,observation
+A268,EXH_SMOKE_TEST_LEAK,exhaust,Leak found in smoke test,Did a smoke test reveal an exhaust leak?,observation
+A269,EXH_CAT_RATTLE,exhaust,Converter rattles when tapped,Does the catalytic converter rattle when tapped?,observation
+A270,EXH_TAILPIPE_SOOTY,exhaust,Sooty tailpipe,Is the tailpipe covered in thick black soot?,observation
+A271,SUS_CLUNK_BUMPS,suspension,Clunk over bumps,Do you hear a clunk from the suspension over bumps?,symptom
+A272,SUS_BOUNCY,suspension,Bouncy ride,Does the car keep bouncing after a bump?,symptom
+A273,SUS_PULLS_SIDE,suspension,Pulls to one side,Does the car pull to one side on a flat road?,symptom
+A274,SUS_WANDER,suspension,Steering wander,Does the car wander and need constant steering correction?,symptom
+A275,SUS_WHEEL_VIBRATION,suspension,Vibration through steering wheel,Does the steering wheel vibrate at certain speeds?,symptom
+A276,SUS_UNEVEN_WEAR,suspension,Uneven tyre wear,Are the tyres wearing unevenly on the inner or outer edge?,symptom
+A277,SUS_SQUEAK,suspension,Squeak over bumps,Do you hear squeaking from the suspension over bumps?,symptom
+A278,SUS_NOSE_DIVE,suspension,Nose dive when braking,Does the front of the car dive heavily when braking?,symptom
+A279,SUS_BODY_ROLL,suspension,Excess body roll,Does the car lean heavily in corners?,symptom
+A280,SUS_SAGGING,suspension,Sagging corner,Does one corner of the car sit lower than the others?,symptom
+A281,SUS_STEERING_PLAY,suspension,Loose steering,Is there play in the steering wheel before the wheels respond?,symptom
+A282,SUS_HARD_STEERING,suspension,Heavy steering,"Is the steering heavy or stiff, especially at low speed?",symptom
+A283,SUS_TURN_CLICK,suspension,Clicking when turning,Do you hear clicking or popping when turning at low speed?,symptom
+A284,SUS_STRUT_LEAK,suspension,Oil leaking from shock,Is there oil leaking down a shock absorber or strut?,observation
+A285,SUS_BOUNCE_FAIL,suspension,Fails bounce test,Does the car bounce more than twice in a bounce test?,observation
+A286,SUS_BALL_JOINT_PLAY,suspension,Ball joint play,Is there play in a ball joint when levered?,observation
+A287,SUS_TIE_ROD_PLAY,suspension,Tie rod end play,Is there play in a tie rod end?,observation
+A288,SUS_BUSHING_CRACKED,suspension,Cracked bushings,Are the control arm bushings cracked or perished?,observation
+A289,SUS_SWAY_LINK_LOOSE,suspension,Loose sway bar link,Is a sway bar link loose or rattling?,observation
+A290,SUS_SPRING_BROKEN,suspension,Broken coil spring,Is a coil spring cracked or broken?,observation
+A291,SUS_BEARING_PLAY,suspension,Wheel bearing play,Is there play or roughness in a wheel bearing when spun?,observation
+A292,SUS_ALIGNMENT_OUT,suspension,Alignment out of spec,Did an alignment check show toe or camber out of specification?,observation
+A293,SUS_TIRE_CUPPING,suspension,Cupped tyres,Are the tyre treads scalloped or cupped?,observation
+A294,SUS_BEARING_NOISE_TURN,suspension,Bearing noise changes in turns,Does a humming noise from a wheel get louder when turning one way?,observation
+A295,SUS_CV_BOOT_TORN,suspension,Torn CV boot,Is a CV joint boot torn with grease thrown around?,observation
+A296,SUS_PS_LEAK,suspension,Power steering fluid leak,Is there power steering fluid leaking from the rack or hoses?,observation
+A297,SUS_PS_WHINE,suspension,Power steering pump whine,Does the power steering pump whine when turning?,observation
+A298,SUS_MOUNT_WORN,suspension,Worn strut mount,Is a strut top mount worn or noisy?,observation
+A299,SUS_PS_BELT_SLIP,suspension,Power steering belt slipping,Is the power steering belt loose or squealing?,observation
+A300,SUS_WHEEL_WOBBLE,suspension,Wheel wobbles when lifted,Does the wheel wobble when spun while lifted off the ground?,observation
